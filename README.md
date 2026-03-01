@@ -1,5 +1,7 @@
 # Kalshi Weather Bot
 
+**Work in progress** — actively being developed and refined.
+
 Edge-based prediction market trading bot for Kalshi temperature markets. Pulls live NWS forecasts, builds a probability model, and trades YES/NO contracts when the market-implied probability diverges from the model's estimate.
 
 ---
